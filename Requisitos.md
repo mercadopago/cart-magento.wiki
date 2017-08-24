@@ -1,5 +1,6 @@
 ### Versão do Magento
-* 1.6.x até a 1.9.x
+* Community Edition 1.6.x - 1.9.x
+* Enterprise Edition 1.11.x - 1.14.x
 
 ### Ambiente
 * LAMP (Linux, Apache, MySQL, and PHP)
