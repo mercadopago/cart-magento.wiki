@@ -18,4 +18,4 @@ El módulo del Mercado Pago para Magento esta integrado con las siguientes funci
 * Otras Funcionalidades
     * Atualización del pedido a través de Cron
     * Pagina de éxito personalizable
-    * Calculadora de Parcelas
+    * Calculadora de Cuotas
