@@ -13,3 +13,9 @@ O módulo do Mercado Pago para o Magento esta integrado com as seguintes funcion
     * [Pagamento com outros meios (Boleto)](https://www.mercadopago.com.br/developers/pt/solutions/payments/custom-checkout/charge-with-other-methods/)
     * Pagamento com dois cartões
     * [Devolução de Pagamentos](https://www.mercadopago.com.br/developers/pt/solutions/payments/custom-checkout/refund-cancel#refund)
+
+
+* Outras funcionalidades
+    * Atualização do pedido através de Cron
+    * Pagina de sucesso personalizável
+    * Calculadora de Parcelas
