@@ -13,3 +13,9 @@ The module of Mercado Pago to Magento is integrated with the features and paymen
     * [Paid with other payment methods](https://www.mercadopago.com.br/developers/en/solutions/payments/custom-checkout/charge-with-other-methods/)
     * Split payments (Two cards)
     * [Refunds of Payments](https://www.mercadopago.com.br/developers/en/solutions/payments/custom-checkout/refund-cancel#refund)
+
+
+* Other features
+    * Order update via Cron
+    * Customizable success page
+    * Installments calculator
