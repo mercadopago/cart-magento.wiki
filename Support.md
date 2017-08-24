@@ -9,5 +9,5 @@ If you have any questions, problems or errors we have a support channel. Send an
 >
 > ![Developer](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/developer_option.png)
 
-Do not worry... We will help you as soon as possible.
+Don't worry... We will help you as soon as possible.
 
