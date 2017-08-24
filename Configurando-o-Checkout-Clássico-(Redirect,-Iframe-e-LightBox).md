@@ -1,0 +1,20 @@
+Esse processo irá explicar como configurar o módulo para aceitar pagamentos com o Checkout Clássico no Redirect, Iframe ou Lightbox:
+
+1. Vá até o menu **Systems > Configuration**, na pagina de configurações vá até a opção **Payment Methods**:
+
+![Configuration](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/config-01.gif)
+
+2. Para configurar as credenciais acesse a opção **Mercado Pago - Classic Checkout**, logo em seguida clique em **Configure**. Irá aparecer o campo de **Client id** e o campo **Client Secret**. Você pode obter as credenciais no link:
+
+[https://www.mercadopago.com/mlb/account/credentials?type=basic](https://www.mercadopago.com/mlb/account/credentials?type=basic)
+
+![Configuration](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/config-04.gif)
+
+3. Com as credenciais preenchidas, agora é necessário habilitar o método de pagamento. Vá até a opção **Enable** e marque como **Yes**. 
+Aproveite e também configure o Tipo do Checkout (**Type Checkout**) e se o usuário deve retornar a sua loja ao finalizar o checkout (**Auto Redirect**).
+
+![Configuration](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/config-05.gif)
+
+4.  Pronto! o Checkout Clássico com Cartão de crédito e Boleto foi configurado e habilitado com sucesso! 
+
+![Configuration](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/save.png)
