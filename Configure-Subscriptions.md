@@ -1,4 +1,4 @@
-This process will explain how to configure the module to accept payments with Basic Checkout in Redirect, Iframe or Lightbox:
+This process will explain how to configure the module to accept recurring payments:
 
 1. Go to the **Systems > Configuration**, in the settings page go to the option **Payment Methods**:
 
