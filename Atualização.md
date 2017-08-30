@@ -1,6 +1,6 @@
-Caso você ja possuo o módulo do Mercado Pago e deseja instalar uma versão mais atual do módulo, aconselhamos remover todos os arquivos relacionados aos módulo anterior.
+Caso você ja possua o módulo do Mercado Pago e deseja instalar uma versão mais atual do módulo, aconselhamos remover todos os arquivos relacionados aos módulo anterior.
 
-A lista de arquivos e pasta a ser removida é:
+A lista de arquivos e pasta a ser removida:
 
 * app/code/community/MercadoPago
 * app/design/adminhtml/default/default/layout/mercadopago.xml
@@ -23,6 +23,6 @@ A lista de arquivos e pasta a ser removida é:
 * app/locale/es_VE/MercadoPago_Core.csv
 * app/locale/pt_BR/MercadoPago_Core.csv
 
-Depois de feito esse processo, execute o processo de instalação.
+Depois de feito esse processo, execute o processo de **Instalação**.
 
 > Lembre-se sempre de realizar um backup da sua antes de fazer qualquer alteração.
