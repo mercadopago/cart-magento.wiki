@@ -5,6 +5,7 @@ Welcome to the Magento Module Wiki of the Mercado Pago!
 * [Requirements](Requirements)
 * [Features](Features)
 * [Installation](Installation)
+* [Upgrade](Upgrade)
 * Checkout Custom
   * [Configure Credit Card and Ticket](Configure-Credit-Card-and-Ticket)
 * Basic Checkout
@@ -22,6 +23,7 @@ Welcome to the Magento Module Wiki of the Mercado Pago!
 * [Requisitos](Requisitos-en-Español)
 * [Funcionalidad](Funcionalidad)
 * [Instalación](Instalación)
+* [Actualización](Actualización)
 * Checkout Personalizado
   * [Configuración de la Tarjeta de crédito y Tickets](Configuración-de-la-tarjeta-de-crédito-y-tickets)
 * Checkout Básico
@@ -38,6 +40,7 @@ Seja bem vindo a Wiki do Módulo Magento do Mercado Pago!
 * [Requisitos](Requisitos)
 * [Funcionalidades](Funcionalidades)
 * [Instalação](Instala%C3%A7%C3%A3o)
+* [Atualização](Atualização)
 * Checkout Custom (Transparente)
   * [Configurando Cartão de Crédito e Boleto](Configura%C3%A7%C3%A3o-Checkout-Custom-(Cart%C3%A3o-de-Cr%C3%A9dito-e-Boleto))
 * Checkout Básico
