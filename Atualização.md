@@ -25,4 +25,4 @@ A lista de arquivos e pasta a ser removida:
 
 Depois de feito esse processo, execute o processo de **Instalação**.
 
-> Lembre-se sempre de realizar um backup da sua antes de fazer qualquer alteração.
+> Lembre-se sempre de realizar um backup da sua loja antes de fazer qualquer alteração.
