@@ -2,7 +2,7 @@ Esse processo irá explicar como configurar o módulo para aceitar pagamentos re
 
 1. Vá até o menu **Systems > Configuration**, na pagina de configurações vá até a opção **Payment Methods**:
 
-![Configuration](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/config-01.gif)
+![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/config-01.gif)
 
 2. Para configurar as credenciais acesse a opção **Mercado Pago - Recurring Payments**, logo em seguida clique em **Configure**. Irá aparecer o campo de **Client id** e o campo **Client Secret**. Você pode obter as credenciais no link:
 
@@ -15,11 +15,11 @@ Esse processo irá explicar como configurar o módulo para aceitar pagamentos re
 * Venezuela: [https://www.mercadopago.com/mlv/account/credentials?type=basic](https://www.mercadopago.com/mlv/account/credentials?type=basic)
 * Peru: [https://www.mercadopago.com/mpe/account/credentials?type=basic](https://www.mercadopago.com/mpe/account/credentials?type=basic)
 
-![Configuration](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/config-re-01.gif)
+![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/config-re-01.gif)
 
 3. Com as credenciais preenchidas, agora é necessário habilitar o método de pagamento. Vá até a opção **Enable** e marque como **Yes**. 
 
-![Configuration](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/config-re-02.gif)
+![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/config-re-02.gif)
 
 4.  Pronto! o Pagamento Recorrente foi configurado com sucesso!
-![Configuration](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/save.png)
+![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/save.png)

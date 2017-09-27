@@ -2,7 +2,7 @@ This process will explain the installation of the Mercado Pago module via Magent
 
 1. Go to **[Magento Connect](https://www.magentocommerce.com/magento-connect/)**, search for **Mercado Pago Payment** and get the module download link:
 
-![Install](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/install-00.gif)
+![Install](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/install-00.gif)
 > The copied link should look like this:
 > http://connect20.magentocommerce.com/community/MercadoPagoTransparent
 
@@ -10,10 +10,10 @@ This process will explain the installation of the Mercado Pago module via Magent
 
 3. Copy the link from **Magento Connect** in the option **Install New Extensions** and click in **Install**.
 
-![Install](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/install-01.gif)
+![Install](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/install-01.gif)
 
 4. Follow the installation process on the tool console, this process takes a few seconds.
 
-![Install](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/install-02.gif)
+![Install](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/install-02.gif)
 
 5. Very Good! The module of Mercado Pago was successfully installed.

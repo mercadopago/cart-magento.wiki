@@ -2,7 +2,7 @@ This process will explain how to configure the module to accept payments with Ch
 
 1. Go to the **Systems > Configuration**, in the settings page go to the option **Payment Methods**:
 
-![Configuration](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/config-01.gif)
+![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/config-01.gif)
 
 2. To set up the credentials go to **Mercado Pago - Custom Checkout**, you will see the field **Public Key** and **Access Token**. You can get the credentials at the link:
 
@@ -16,7 +16,7 @@ This process will explain how to configure the module to accept payments with Ch
 * Peru: [https://www.mercadopago.com/mpe/account/credentials](https://www.mercadopago.com/mpe/account/credentials)
 
 
-![Configuration](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/config-02.gif)
+![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/config-02.gif)
 
 > There are two types of credentials:
 > * Modo Sandbox: The credentials in this way are used for testing.
@@ -24,8 +24,8 @@ This process will explain how to configure the module to accept payments with Ch
 
 3. With your credentials filled, you need to enable payment methods. Click in **Configure** and check **Enable** as **Yes**. Make this process for **Checkout Custom - Credit Card** and **Checkout Custom - Ticket** and then click on **Save Config**.
 
-![Configuration](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/config-03.gif)
+![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/config-03.gif)
 
 4. Very good! The Checkout Custom with Credit Card and Ticket has been configured and enabled successfully!
  
-![Configuration](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/save.png)
+![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/save.png)

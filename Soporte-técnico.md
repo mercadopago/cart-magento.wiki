@@ -8,7 +8,7 @@ Envié un email a modulos@mercadopago.com con la seguinte información:
 * Versión del módulo, si está utilizando.
 > Puede obtener la versión del módulo en la configuración del módulo. Para acceder a la configuración del módulo vaya a **System > Configuration**, haga clic en la opción **Payment Methods**, vaya a la opción **Mercado Pago - Global Configuration** en la sesión **Developer Options** usted encontrará la opción **Version Module**, conforme la imagen:
 >
-> ![Developer](https://raw.githubusercontent.com/gmatsuoka/cart-magento/master/README.img/wiki/developer_option.png)
+> ![Developer](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/developer_option.png)
 
 No te preocupes... Vamos a ayudarle lo más rápidamente posible.
 
