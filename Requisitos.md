@@ -1,5 +1,5 @@
 ### Versão do Magento
-* Community Edition 1.6.x - 1.9.x
+* Community Edition 1.8.x - 1.9.x
 * Enterprise Edition 1.11.x - 1.14.x
 
 ### Ambiente
