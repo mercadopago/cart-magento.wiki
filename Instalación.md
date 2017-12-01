@@ -2,7 +2,7 @@ Este proceso explicará la instalación del módulo Mercado Pago vía Package y 
 
 **Instalación via Marketplace**
 
-1. Acceda el **[Magento Marketplace](https://marketplace.magento.com/)**, busque por **Mercado Pago Payment**, seleccione el módulo para la versión **M1**, agregue el módulo en el carrito y finalize el proceso de compra (no tendrá ningún costo):
+1. Acceda el **[Magento Marketplace](https://marketplace.magento.com/)**, busque por **Mercado Pago**, seleccione el módulo para la versión **M1**, agregue el módulo en el carrito y finalize el proceso de compra (no tendrá ningún costo):
 ![Install](https://github.com/mercadopago/cart-magento/blob/master/README.img/wiki/marketplace_1.gif)
 
 2. Al finalizar el proceso de "compra", haga un clic en **Install** y copie la url que estará disponible en la pantalla:
