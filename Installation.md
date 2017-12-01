@@ -1,19 +1,32 @@
-This process will explain the installation of the Mercado Pago module via Magento Connect:
+This process will explain the installation of the Mercado Pago module via Package and Marketplace:
 
-1. Go to **[Magento Connect](https://www.magentocommerce.com/magento-connect/)**, search for **Mercado Pago Payment** and get the module download link:
+**Installation via Marketplace**
 
-![Install](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/install-00.gif)
+1. Go to **[Magento Marketplace](https://marketplace.magento.com/)**, search for **Mercado Pago Payment**, select the module version **M1**, add the module to the cart and complete the purchase process (you will have no cost):
+![Install](https://github.com/mercadopago/cart-magento/blob/master/README.img/wiki/marketplace_1.gif)
+
+2. When finalizing the process of "purchase", click in **Install** and copy the link:
+![Install](https://github.com/mercadopago/cart-magento/blob/master/README.img/wiki/marketplace_2.gif)
 > The copied link should look like this:
-> http://connect20.magentocommerce.com/community/MercadoPagoTransparent
+> https://connect20.magentocommerce.com/e848b7a0bc8735cd525582c/mercadopago+MercadoPago-2.9.0
+
+3. To install we will use the **Magento Connect Manager**, access the Magento Admin and go to the menu **System > Magento Connect > Magento Connect Manager**. 
+
+4. Copy the link obtained in the **Magento Marketplace** in the option **Install New Extensions** and click in **Install**.
+
+![Install](https://github.com/mercadopago/cart-magento/blob/master/README.img/wiki/marketplace_3.gif)
+
+5. Very Good! The module of Mercado Pago was successfully installed.
+
+**Installation via Package**
+
+1. Vá até o **[Github do Módulo Magento do Mercado Pago](https://github.com/mercadopago/cart-magento)**, faça o download do arquivo que possui a extensão **.tgz** (Exemplo: MercadoPago-2.10.0.tgz):
+![Install](https://github.com/mercadopago/cart-magento/blob/master/README.img/wiki/download_github.gif)
 
 2. To install we will use the **Magento Connect Manager**, access the Magento Admin and go to the menu **System > Magento Connect > Magento Connect Manager**. 
 
-3. Copy the link from **Magento Connect** in the option **Install New Extensions** and click in **Install**.
+3. Upload the file in option **Direct package file upload** and click in **Upload**:
 
-![Install](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/install-01.gif)
+![Install](https://github.com/mercadopago/cart-magento/blob/master/README.img/wiki/install_tgz.gif)
 
-4. Follow the installation process on the tool console, this process takes a few seconds.
-
-![Install](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/install-02.gif)
-
-5. Very Good! The module of Mercado Pago was successfully installed.
+4. Very Good! The module of Mercado Pago was successfully installed.
