@@ -1,19 +1,28 @@
-Esse processo irá explicar a instalação do módulo Mercado Pago via Magento Connect:
+Esse processo irá explicar a instalação do módulo Mercado Pago via Package e Marketplace:
 
-1. Vá até o **[Magento Connect](https://www.magentocommerce.com/magento-connect/)**, pesquise por **Mercado Pago Payment** e obtenha o link para download do módulo:
+**Instalação via Marketplace**
 
-![Install](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/install-00.gif)
+1. Vá até o **[Magento Marketplace](https://marketplace.magento.com/)**, pesquise por **Mercado Pago Payment**, selecione o módulo para versão **M1**, adicione o módulo no carrinho e finalize o processo de compra (você não terá custo nenhum):
+![Install](https://github.com/gmatsuoka/cart-magento/blob/master/README.img/wiki/marketplace_1.gif)
+
+2. Ao finalizar o processo de "compra", clique em **Install** e copie o link que será disponibilizado na tela:
+![Install](https://github.com/gmatsuoka/cart-magento/blob/master/README.img/wiki/marketplace_2.gif)
 > O link copiado deve ser igual a esse: 
-> http://connect20.magentocommerce.com/community/MercadoPagoTransparent
+> https://connect20.magentocommerce.com/e848b7a0bc8735cd525582c/mercadopago+MercadoPago-2.9.0
 
-2. Para efetuar a instalação iremos utilizar a ferramenta **Magento Connect Manager**, acesse o admin do Magento e vá até o menu  **System > Magento Connect > Magento Connect Manager**. 
+3. Para efetuar a instalação iremos utilizar a ferramenta **Magento Connect Manager**, acesse o admin do Magento e vá até o menu  **System > Magento Connect > Magento Connect Manager**, cole o link obtido no **Magento Marketplace** na opção **Install New Extensions** e click em **Install**.
 
-3. Copie o link obtido no **Magento Connect** na opção **Install New Extensions** e click em **Install**.
+![Install](https://github.com/gmatsuoka/cart-magento/blob/master/README.img/wiki/marketplace_3.gif)
 
-![Install](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/install-01.gif)
+4. Pronto! o módulo do Mercado Pago foi instalado com sucesso.
 
-4.  Acompanhe o processo de instalação no console da ferramenta, esse processo demora alguns segundos.
+**Instalação via Package**
 
-![Install](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/install-02.gif)
+1. Vá até o **[Github do Módulo Magento do Mercado Pago](https://github.com/mercadopago/cart-magento)**, faça o download do arquivo que possui a extenção **.tgz** (Exemplo: MercadoPago-2.10.0.tgz):
+![Install](https://github.com/gmatsuoka/cart-magento/blob/master/README.img/wiki/download_github.gif)
 
-5. Pronto! o módulo do Mercado Pago foi instalado com sucesso.
+2. Para efetuar a instalação iremos utilizar a ferramenta **Magento Connect Manager**, acesse o admin do Magento e vá até o menu  **System > Magento Connect > Magento Connect Manager**, vá até a opção **Direct package file upload** localize o módulo e click em **Upload**.
+
+![Install](https://github.com/gmatsuoka/cart-magento/blob/master/README.img/wiki/install_tgz.gif)
+
+3. Pronto! o módulo do Mercado Pago foi instalado com sucesso.
