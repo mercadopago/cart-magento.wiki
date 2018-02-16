@@ -21,11 +21,11 @@ This process will explain how to configure the module to accept recurring paymen
 
 ![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/config-re-02.gif)
 
-4. In the **Back Url** option add the url that the user will be redirected after finishing the authorization flow in the Paid Market.
+4. In the **Back Url** option add the url that the user will be redirected after finishing the authorization flow in the Mercado Pago.
 
 5. The recurring payments has been configured and enable successfully in your store!
 
 ![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/save.png)
 
-6. Go to the link [https://www.mercadopago.com.br/ipn-notifications](https://www.mercadopago.com.br/ipn-notifications) and configure the notification url. The notification url follows the following pattern:
+6. To complete the setup process, go to the link [https://www.mercadopago.com.br/ipn-notifications](https://www.mercadopago.com.br/ipn-notifications) and configure the notification url. The notification url follows the following pattern:
 > http://your_store_url.com/index.php/mercadopago/notifications/
