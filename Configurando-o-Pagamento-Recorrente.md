@@ -21,5 +21,10 @@ Esse processo irá explicar como configurar o módulo para aceitar pagamentos re
 
 ![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/config-re-02.gif)
 
-4.  Pronto! o Pagamento Recorrente foi configurado com sucesso!
+4. Na opção **Back Url**, adicione a url que o usuário será redirecionado após finalizar o fluxo de autorização no Mercado Pago.
+
+5.  O Pagamento Recorrente foi configurado com sucesso na sua loja!
 ![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/save.png)
+
+6. Para completar o processo de configuração, acesse o link [https://www.mercadopago.com.br/ipn-notifications](https://www.mercadopago.com.br/ipn-notifications) e configure a url da notificação. A URL de notificação segue o seguinte padrão:
+> http://your_store_url.com/index.php/mercadopago/notifications/
