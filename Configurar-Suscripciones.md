@@ -28,4 +28,4 @@ Este proceso explicará cómo configurar el módulo para aceptar pagos con suscr
 ![Configuration](https://raw.githubusercontent.com/mercadopago/cart-magento/master/README.img/wiki/save.png)
 
 6. Para completar el proceso de configuración, vaya a [https://www.mercadopago.com.br/ipn-notifications](https://www.mercadopago.com.br/ipn-notifications) y configure la url de notificación. La url de notificación sigue el siguiente patrón:
-http://your_store_url.com/index.php/mercadopago/notifications/
+> http://your_store_url.com/index.php/mercadopago/notifications/
