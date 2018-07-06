@@ -1,5 +1,4 @@
-Caso tenha alguma dúvida, problema ou erro temos um canal de atendimento. 
-Envie um email para modulos@mercadopago.com com as seguintes informações:
+Caso tenha alguma dúvida, problema ou erro temos um canal de atendimento em nosso [sitio para desenvolvedores](https:/developers.mercadopago.com).
 
 * Email da sua conta Mercado Pago.
 * Detalhes sobre a sua duvida, problema ou erro.
