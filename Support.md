@@ -1,4 +1,4 @@
-If you have any questions, problems or errors we have a support channel. Send an email to modulos@mercadopago.com with the following information:
+If you have any questions, problems or errors we have a support channel in our [developers site](https://developers.mercadopago.com).
 
 * Email of your account Mercado Pago.
 * Details about your question, problem or error.
