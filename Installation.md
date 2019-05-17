@@ -1,22 +1,4 @@
-This process will explain the installation of the Mercado Pago module via Package and Marketplace:
-
-**Installation via Marketplace**
-
-1. Go to **[Magento Marketplace](https://marketplace.magento.com/)**, search for **Mercado Pago**, select the module version **M1**, add the module to the cart and complete the purchase process (you will have no cost):
-![Install](https://github.com/mercadopago/cart-magento/blob/master/README.img/wiki/marketplace_1.gif)
-
-2. When finalizing the process of "purchase", click in **Install** and copy the link:
-![Install](https://github.com/mercadopago/cart-magento/blob/master/README.img/wiki/marketplace_2.gif)
-> The copied link should look like this:
-> https://connect20.magentocommerce.com/e848b7a0bc8735cd525582c/mercadopago+MercadoPago-2.9.0
-
-3. To install we will use the **Magento Connect Manager**, access the Magento Admin and go to the menu **System > Magento Connect > Magento Connect Manager**. 
-
-4. Copy the link obtained in the **Magento Marketplace** in the option **Install New Extensions** and click in **Install**.
-
-![Install](https://github.com/mercadopago/cart-magento/blob/master/README.img/wiki/marketplace_3.gif)
-
-5. Very Good! The module of Mercado Pago was successfully installed.
+This process will explain the installation of the Mercado Pago module via Package:
 
 **Installation via Package**
 
