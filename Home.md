@@ -1,52 +1,20 @@
-## Tutorial in English
+[[https://http2.mlstatic.com/ui/navigation/5.3.7/mercadopago/logo__large.png|Mercado Pago]]
 
-Welcome to the Magento Module Wiki of the Mercado Pago!
+The Mercado Pago plugin for Magento 1 allows you to expand the functionalities of your online store and offer a unique payment experience for your customers.
 
-* [Requirements](Requirements)
-* [Features](Features)
-* [Installation](Installation)
-* [Upgrade](Upgrade)
-* Checkout Custom
-  * [Configure Credit Card and Ticket](Configure-Credit-Card-and-Ticket)
-* Basic Checkout
-  * [Configure Checkout Redirect, Iframe, and LightBox](Configure-Checkout-Redirect,-Iframe-and-LightBox)
-  * [Configure Mercado Envios](Configure-Mercado-Envios)
-  * [Configure Subscriptions](Configure-Subscriptions)
-* [Payment Notification status Settings](Payment-Notification-status-settings)
-* [FAQ](FAQ-English)
-* [Support](Support)
+## Documentation in English
 
-## Tutorial en Español
+For a better experience, you will be redirected to our site by clicking on the links below:
 
-¡Bienvenido a Wiki del Módulo Magento del Mercado Pago!
+* [Features](https://www.mercadopago.com.br/developers/en/plugins_sdks/plugins/official/magento/#bookmark_features)
+* [Requirements](https://www.mercadopago.com.br/developers/en/plugins_sdks/plugins/official/magento/#bookmark_requirements)
+* [Installation](https://www.mercadopago.com.br/developers/en/plugins_sdks/plugins/official/magento/#bookmark_installation)
+* [Upgrade](https://www.mercadopago.com.br/developers/en/plugins_sdks/plugins/official/magento/#bookmark_upgrade)
+* [Configure Checkout Custom](https://www.mercadopago.com.br/developers/en/plugins_sdks/plugins/official/magento/#bookmark_configure_checkout_custom_(credit_card_and_ticket))
+* [Configure Mercado Pago Checkout](https://www.mercadopago.com.br/developers/en/plugins_sdks/plugins/official/magento/#bookmark_configure_checkout_classic)
+* [Configure Subscriptions](https://www.mercadopago.com.br/developers/en/plugins_sdks/plugins/official/magento/#bookmark_configure_subscriptions)
+* [Payment Notification Status Settings](https://www.mercadopago.com.br/developers/en/plugins_sdks/plugins/official/magento/#bookmark_payment_notification_status_settings)
 
-* [Requisitos](Requisitos-en-Español)
-* [Funcionalidad](Funcionalidad)
-* [Instalación](Instalación)
-* [Actualización](Actualización)
-* Checkout Personalizado
-  * [Configuración de la Tarjeta de crédito y Tickets](Configuración-de-la-tarjeta-de-crédito-y-tickets)
-* Checkout Básico
-  * [Configurar el Checkout Redirect, Iframe y LightBox](Configurar-el-Checkout-Redirect,-Iframe-y-LightBox)
-  * [Configurar el Mercado Envios](Configurar-Mercado-Envios)
-  * [Configurar Suscripciones](Configurar-Suscripciones)
-* [Configuración de estado de las notificaciones de Pago](Configuración-de-estado-de-las-notificaciones-de-Pago)
-* [FAQ](FAQ-Espanhol)
-* [Soporte técnico](Soporte-técnico)
+## Support
 
-## Tutorial em Português
-
-Seja bem vindo a Wiki do Módulo Magento do Mercado Pago!
-* [Requisitos](Requisitos)
-* [Funcionalidades](Funcionalidades)
-* [Instalação](Instala%C3%A7%C3%A3o)
-* [Atualização](Atualização)
-* Checkout Custom (Transparente)
-  * [Configurando Cartão de Crédito e Boleto](Configura%C3%A7%C3%A3o-Checkout-Custom-(Cart%C3%A3o-de-Cr%C3%A9dito-e-Boleto))
-* Checkout Básico
-  * [Configurando o Checkout Redirect, Iframe e LightBox](Configurando-o-Checkout-Cl%C3%A1ssico-(Redirect,-Iframe-e-LightBox))
-  * [Configurando o Mercado Envios](Configurando-o-Mercado-Envios)
-  * [Configurando o Pagamento Recorrente](Configurando-o-Pagamento-Recorrente)
-* [Configurações de status de Notificações de Pagamento](Configurações-de-status-de-Notificações-de-Pagamento)
-* [FAQ](FAQ-Portugues)
-* [Suporte](Suporte)
+Something's wrong? [Get in touch with our support](https://www.mercadopago.com.ar/developers/en/support)
